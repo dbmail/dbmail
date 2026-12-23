@@ -10,6 +10,8 @@ All notable changes to this project will be documented in this file.
 - Log the event loop failure and exit non-zero thanks to mviazovskyi
 - dbmail-sievecmd -a works as expected thanks to GuusHoutzager for reporting
 - Log format IPv4 and IPv6 instead of IPv6 thanks to jaro3 reporting the anomaly
+- enable_cram_md5 default to no thanks to uc.surf
+- Improved CRAM-MD5 verification and checks thanks to uc.surf
 
 ## [3.5.6] - 2026-07-15
 - Config option reuseport added thanks to benibr

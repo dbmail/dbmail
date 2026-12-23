@@ -193,7 +193,7 @@ START_TEST(test_auth_cram_md5)
 	const char *expect = "PDE4OTYuNjk3MTcwOTUyQHBvc3RvZmZpY2UucmVzdG9uLm1jaS5uZXQ+";
 	const char *secret = "tanstaaftanstaaf";
 	const char *ch;
-        char *r;
+	char *r;
 
 	c = Cram_new();
 	Cram_setChallenge(c, challenge);
@@ -206,6 +206,18 @@ START_TEST(test_auth_cram_md5)
 	fail_unless(Cram_decode(c, response) == TRUE);
 	fail_unless(Cram_verify(c, secret) == TRUE);
 
+	Cram_free(&c);
+	c = Cram_new();
+
+	Cram_setChallenge(c, challenge);
+	fail_unless(Cram_decode(c, "AGRibWFpbAA=") == TRUE);
+	fail_unless(Cram_verify(c, secret) == FALSE);
+	Cram_free(&c);
+
+	c = Cram_new();
+	Cram_setChallenge(c, challenge);
+	fail_unless(Cram_decode(c, "AGRibWFpbCAA") == TRUE);
+	fail_unless(Cram_verify(c, secret) == FALSE);
 	Cram_free(&c);
 }
 END_TEST
