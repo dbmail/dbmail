@@ -93,6 +93,11 @@ gboolean Cram_verify(T C, const char *credentials)
 	gboolean r = FALSE;
 	unsigned char d[FIELDSIZE];
 	char hash[FIELDSIZE];
+	size_t hash_len, resp_len, i;
+	volatile unsigned char diff = 0;
+
+	if (!C || !C->challenge || !C->response || !credentials)
+		return FALSE;
 
 	memset(d, 0, sizeof(d));
 	memset(hash, 0, sizeof(hash));
@@ -102,7 +107,14 @@ gboolean Cram_verify(T C, const char *credentials)
 	mhash_hmac_deinit(ctx, (gpointer)d);
 	dm_digest(d, MHASH_MD5, hash);
 
-	if (strncmp(C->response, hash, strlen(C->response))==0)
+	hash_len = strlen(hash);
+	resp_len = strlen(C->response);
+	if (resp_len != hash_len)
+		return FALSE;
+
+	for (i = 0; i < hash_len; i++)
+		diff |= (unsigned char)(C->response[i] ^ hash[i]);
+	if (diff == 0)
 		r = TRUE;
 
 	return r;
