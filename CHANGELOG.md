@@ -12,6 +12,7 @@ All notable changes to this project will be documented in this file.
 - Log format IPv4 and IPv6 instead of IPv6 thanks to jaro3 reporting the anomaly
 - enable_cram_md5 default to no thanks to uc.surf
 - Improved CRAM-MD5 verification and checks thanks to uc.surf
+- MAX_MESSAGE_SIZE set to 10Mb thanks to Weicheng Lin, Laile Xi, Kejin Xu
 
 ## [3.5.6] - 2026-07-15
 - Config option reuseport added thanks to benibr

@@ -2179,6 +2179,12 @@ int imap4_tokenizer_main(ImapSession *self, const char *buffer)
 					maxoctets = strtoul(maxsize, NULL, 0);
 					TRACE(TRACE_DEBUG, "using MAX_MESSAGE_SIZE [%s -> %" PRIu64 " octets]", 
 							maxsize, (uint64_t)maxoctets);
+				} else {
+					// 1 MB = 1 × 1,000,000 = 10,485,76 octets
+					//maxoctets = 1048576;
+					maxoctets = 102400;
+					TRACE(TRACE_DEBUG, "using default MAX_MESSAGE_SIZE [%s -> %" PRIu64 " octets]",
+						  maxsize, (uint64_t)maxoctets);
 				}
 
 				if ((maxoctets > 0) && (octets > maxoctets)) {
