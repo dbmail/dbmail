@@ -1,7 +1,7 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
-## [tba] - 0000-00-00
+## [3.5.7] - 2026-12-24
 - Changing passwords completes with errors reported by nauftre, now fixed
 - Checks added for connection_pool and ensure_exit
 - Exit deadlock in the thread pool fixed thanks to mviazovskyi
@@ -11,8 +11,8 @@ All notable changes to this project will be documented in this file.
 - dbmail-sievecmd -a works as expected thanks to GuusHoutzager for reporting
 - Log format IPv4 and IPv6 instead of IPv6 thanks to jaro3 reporting the anomaly
 - enable_cram_md5 default to no thanks to uc.surf
-- Improved CRAM-MD5 verification and checks thanks to uc.surf
-- MAX_MESSAGE_SIZE set to 10Mb thanks to Weicheng Lin, Laile Xi, Kejin Xu
+- CVE-2026-159221 Improved CRAM-MD5 verification and checks thanks to uc.surf
+- CVE-2026-159222 MAX_MESSAGE_SIZE set to 100Kb thanks to Weicheng Lin, Laile Xi, Kejin Xu
 
 ## [3.5.6] - 2026-07-15
 - Config option reuseport added thanks to benibr

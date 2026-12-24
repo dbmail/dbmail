@@ -1,3 +1,17 @@
+dbmail (3.5.7) unstable; urgency=high
+* Changing passwords completes with errors reported by nauftre, now fixed
+* Checks added for connection_pool and ensure_exit
+* Exit deadlock in the thread pool fixed thanks to mviazovskyi
+* Check added for zero-length blob storage thanks to mviazovskyi
+* Close the client socket only once in ci_close thanks to mviazovskyi
+* Log the event loop failure and exit non-zero thanks to mviazovskyi
+* dbmail-sievecmd -a works as expected thanks to GuusHoutzager for reporting
+* Log format IPv4 and IPv6 instead of IPv6 thanks to jaro3 reporting the anomaly
+* enable_cram_md5 default to no thanks to uc.surf
+* CVE-2026-159221 Improved CRAM-MD5 verification and checks thanks to uc.surf
+* CVE-2026-159222 MAX_MESSAGE_SIZE set to 100Kb thanks to Weicheng Lin, Laile Xi, Kejin Xu
+-- Alan Hicks <ahicks@p-o.co.uk>  Thu, 24 Dec 2026 00:00:00 +0000
+
 dbmail (3.5.6) unstable; urgency=medium
 * Config option reuseport added thanks to benibr
 * Database pool debug info added for size and active

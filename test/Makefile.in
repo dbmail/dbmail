@@ -90,29 +90,31 @@ PRE_UNINSTALL = :
 POST_UNINSTALL = :
 build_triplet = @build@
 host_triplet = @host@
-@WITHCHECK_TRUE@TESTS = check_dbmail_common$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_server$(EXEEXT) \
+@WITHCHECK_TRUE@TESTS = check_dbmail_init$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_auth$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_capa$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_clientbase$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_common$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_connection_pool$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_db$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_deliver$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_disconnect_all$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_dsn$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_ensure_exit$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_fd_headroom$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_imapd$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_message$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_list$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_mailbox$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_mailboxstate$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_auth$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_message$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_misc$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_list$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_mempool$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_user$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_util$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_util_empty_envelope$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_dsn$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_capa$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_server$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_sset$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_string$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_db$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_ensure_exit$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_connection_pool$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_connection_pool_crash$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_disconnect_all$(EXEEXT)
+@WITHCHECK_TRUE@	check_dbmail_user$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_util$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_util_empty_envelope$(EXEEXT)
 @WITHCHECK_TRUE@noinst_PROGRAMS = $(am__EXEEXT_1)
 subdir = test
 ACLOCAL_M4 = $(top_srcdir)/aclocal.m4
@@ -127,29 +129,31 @@ mkinstalldirs = $(install_sh) -d
 CONFIG_HEADER = $(top_builddir)/config.h
 CONFIG_CLEAN_FILES =
 CONFIG_CLEAN_VPATH_FILES =
-@WITHCHECK_TRUE@am__EXEEXT_1 = check_dbmail_common$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_server$(EXEEXT) \
+@WITHCHECK_TRUE@am__EXEEXT_1 = check_dbmail_init$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_auth$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_capa$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_clientbase$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_common$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_connection_pool$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_db$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_deliver$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_disconnect_all$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_dsn$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_ensure_exit$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_fd_headroom$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_imapd$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_message$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_list$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_mailbox$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_mailboxstate$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_auth$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_message$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_misc$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_list$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_mempool$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_user$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_util$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_util_empty_envelope$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_dsn$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_capa$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_server$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_sset$(EXEEXT) \
 @WITHCHECK_TRUE@	check_dbmail_string$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_db$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_ensure_exit$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_connection_pool$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_connection_pool_crash$(EXEEXT) \
-@WITHCHECK_TRUE@	check_dbmail_disconnect_all$(EXEEXT)
+@WITHCHECK_TRUE@	check_dbmail_user$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_util$(EXEEXT) \
+@WITHCHECK_TRUE@	check_dbmail_util_empty_envelope$(EXEEXT)
 PROGRAMS = $(noinst_PROGRAMS)
 am__check_dbmail_auth_SOURCES_DIST = check_dbmail_auth.c
 @WITHCHECK_TRUE@am_check_dbmail_auth_OBJECTS =  \
@@ -172,6 +176,13 @@ am__check_dbmail_capa_SOURCES_DIST = check_dbmail_capa.c
 check_dbmail_capa_OBJECTS = $(am_check_dbmail_capa_OBJECTS)
 @WITHCHECK_TRUE@check_dbmail_capa_DEPENDENCIES =  \
 @WITHCHECK_TRUE@	$(am__DEPENDENCIES_2)
+am__check_dbmail_clientbase_SOURCES_DIST = check_dbmail_clientbase.c
+@WITHCHECK_TRUE@am_check_dbmail_clientbase_OBJECTS =  \
+@WITHCHECK_TRUE@	check_dbmail_clientbase.$(OBJEXT)
+check_dbmail_clientbase_OBJECTS =  \
+	$(am_check_dbmail_clientbase_OBJECTS)
+@WITHCHECK_TRUE@check_dbmail_clientbase_DEPENDENCIES =  \
+@WITHCHECK_TRUE@	$(am__DEPENDENCIES_2)
 am__check_dbmail_common_SOURCES_DIST = check_dbmail_common.c
 @WITHCHECK_TRUE@am_check_dbmail_common_OBJECTS =  \
 @WITHCHECK_TRUE@	check_dbmail_common.$(OBJEXT)
@@ -185,14 +196,6 @@ am__check_dbmail_connection_pool_SOURCES_DIST =  \
 check_dbmail_connection_pool_OBJECTS =  \
 	$(am_check_dbmail_connection_pool_OBJECTS)
 @WITHCHECK_TRUE@check_dbmail_connection_pool_DEPENDENCIES =  \
-@WITHCHECK_TRUE@	$(am__DEPENDENCIES_2)
-am__check_dbmail_connection_pool_crash_SOURCES_DIST =  \
-	check_dbmail_connection_pool_crash.c
-@WITHCHECK_TRUE@am_check_dbmail_connection_pool_crash_OBJECTS =  \
-@WITHCHECK_TRUE@	check_dbmail_connection_pool_crash.$(OBJEXT)
-check_dbmail_connection_pool_crash_OBJECTS =  \
-	$(am_check_dbmail_connection_pool_crash_OBJECTS)
-@WITHCHECK_TRUE@check_dbmail_connection_pool_crash_DEPENDENCIES =  \
 @WITHCHECK_TRUE@	$(am__DEPENDENCIES_2)
 am__check_dbmail_db_SOURCES_DIST = check_dbmail_db.c
 @WITHCHECK_TRUE@am_check_dbmail_db_OBJECTS =  \
@@ -226,8 +229,9 @@ check_dbmail_ensure_exit_OBJECTS =  \
 	$(am_check_dbmail_ensure_exit_OBJECTS)
 @WITHCHECK_TRUE@check_dbmail_ensure_exit_DEPENDENCIES =  \
 @WITHCHECK_TRUE@	$(am__DEPENDENCIES_2)
-am__check_dbmail_imapd_SOURCES_DIST = $(top_srcdir)/src/dm_quota.c \
-	$(top_srcdir)/src/imap4.c $(top_srcdir)/src/imapcommands.c \
+am__check_dbmail_fd_headroom_SOURCES_DIST =  \
+	$(top_srcdir)/src/dm_quota.c $(top_srcdir)/src/imap4.c \
+	$(top_srcdir)/src/imapcommands.c \
 	$(top_srcdir)/src/dm_imapsession.c check_dbmail_imapd.c
 am__dirstamp = $(am__leading_dot)dirstamp
 @WITHCHECK_TRUE@am__objects_1 =  \
@@ -235,10 +239,25 @@ am__dirstamp = $(am__leading_dot)dirstamp
 @WITHCHECK_TRUE@	$(top_builddir)/src/imap4.$(OBJEXT) \
 @WITHCHECK_TRUE@	$(top_builddir)/src/imapcommands.$(OBJEXT) \
 @WITHCHECK_TRUE@	$(top_builddir)/src/dm_imapsession.$(OBJEXT)
+@WITHCHECK_TRUE@am_check_dbmail_fd_headroom_OBJECTS =  \
+@WITHCHECK_TRUE@	$(am__objects_1) check_dbmail_imapd.$(OBJEXT)
+check_dbmail_fd_headroom_OBJECTS =  \
+	$(am_check_dbmail_fd_headroom_OBJECTS)
+@WITHCHECK_TRUE@check_dbmail_fd_headroom_DEPENDENCIES =  \
+@WITHCHECK_TRUE@	$(am__DEPENDENCIES_2)
+am__check_dbmail_imapd_SOURCES_DIST = $(top_srcdir)/src/dm_quota.c \
+	$(top_srcdir)/src/imap4.c $(top_srcdir)/src/imapcommands.c \
+	$(top_srcdir)/src/dm_imapsession.c check_dbmail_imapd.c
 @WITHCHECK_TRUE@am_check_dbmail_imapd_OBJECTS = $(am__objects_1) \
 @WITHCHECK_TRUE@	check_dbmail_imapd.$(OBJEXT)
 check_dbmail_imapd_OBJECTS = $(am_check_dbmail_imapd_OBJECTS)
 @WITHCHECK_TRUE@check_dbmail_imapd_DEPENDENCIES =  \
+@WITHCHECK_TRUE@	$(am__DEPENDENCIES_2)
+am__check_dbmail_init_SOURCES_DIST = check_dbmail_init.c
+@WITHCHECK_TRUE@am_check_dbmail_init_OBJECTS =  \
+@WITHCHECK_TRUE@	check_dbmail_init.$(OBJEXT)
+check_dbmail_init_OBJECTS = $(am_check_dbmail_init_OBJECTS)
+@WITHCHECK_TRUE@check_dbmail_init_DEPENDENCIES =  \
 @WITHCHECK_TRUE@	$(am__DEPENDENCIES_2)
 am__check_dbmail_list_SOURCES_DIST = check_dbmail_list.c
 @WITHCHECK_TRUE@am_check_dbmail_list_OBJECTS =  \
@@ -340,15 +359,16 @@ am__depfiles_remade = $(top_builddir)/src/$(DEPDIR)/dm_imapsession.Po \
 	$(top_builddir)/src/$(DEPDIR)/imapcommands.Po \
 	./$(DEPDIR)/check_dbmail_auth.Po \
 	./$(DEPDIR)/check_dbmail_capa.Po \
+	./$(DEPDIR)/check_dbmail_clientbase.Po \
 	./$(DEPDIR)/check_dbmail_common.Po \
 	./$(DEPDIR)/check_dbmail_connection_pool.Po \
-	./$(DEPDIR)/check_dbmail_connection_pool_crash.Po \
 	./$(DEPDIR)/check_dbmail_db.Po \
 	./$(DEPDIR)/check_dbmail_deliver.Po \
 	./$(DEPDIR)/check_dbmail_disconnect_all.Po \
 	./$(DEPDIR)/check_dbmail_dsn.Po \
 	./$(DEPDIR)/check_dbmail_ensure_exit.Po \
 	./$(DEPDIR)/check_dbmail_imapd.Po \
+	./$(DEPDIR)/check_dbmail_init.Po \
 	./$(DEPDIR)/check_dbmail_list.Po \
 	./$(DEPDIR)/check_dbmail_mailbox.Po \
 	./$(DEPDIR)/check_dbmail_mailboxstate.Po \
@@ -381,15 +401,16 @@ am__v_CCLD_ = $(am__v_CCLD_@AM_DEFAULT_V@)
 am__v_CCLD_0 = @echo "  CCLD    " $@;
 am__v_CCLD_1 = 
 SOURCES = $(check_dbmail_auth_SOURCES) $(check_dbmail_capa_SOURCES) \
+	$(check_dbmail_clientbase_SOURCES) \
 	$(check_dbmail_common_SOURCES) \
 	$(check_dbmail_connection_pool_SOURCES) \
-	$(check_dbmail_connection_pool_crash_SOURCES) \
 	$(check_dbmail_db_SOURCES) $(check_dbmail_deliver_SOURCES) \
 	$(check_dbmail_disconnect_all_SOURCES) \
 	$(check_dbmail_dsn_SOURCES) \
 	$(check_dbmail_ensure_exit_SOURCES) \
-	$(check_dbmail_imapd_SOURCES) $(check_dbmail_list_SOURCES) \
-	$(check_dbmail_mailbox_SOURCES) \
+	$(check_dbmail_fd_headroom_SOURCES) \
+	$(check_dbmail_imapd_SOURCES) $(check_dbmail_init_SOURCES) \
+	$(check_dbmail_list_SOURCES) $(check_dbmail_mailbox_SOURCES) \
 	$(check_dbmail_mailboxstate_SOURCES) \
 	$(check_dbmail_mempool_SOURCES) \
 	$(check_dbmail_message_SOURCES) $(check_dbmail_misc_SOURCES) \
@@ -399,15 +420,17 @@ SOURCES = $(check_dbmail_auth_SOURCES) $(check_dbmail_capa_SOURCES) \
 	$(check_dbmail_util_empty_envelope_SOURCES)
 DIST_SOURCES = $(am__check_dbmail_auth_SOURCES_DIST) \
 	$(am__check_dbmail_capa_SOURCES_DIST) \
+	$(am__check_dbmail_clientbase_SOURCES_DIST) \
 	$(am__check_dbmail_common_SOURCES_DIST) \
 	$(am__check_dbmail_connection_pool_SOURCES_DIST) \
-	$(am__check_dbmail_connection_pool_crash_SOURCES_DIST) \
 	$(am__check_dbmail_db_SOURCES_DIST) \
 	$(am__check_dbmail_deliver_SOURCES_DIST) \
 	$(am__check_dbmail_disconnect_all_SOURCES_DIST) \
 	$(am__check_dbmail_dsn_SOURCES_DIST) \
 	$(am__check_dbmail_ensure_exit_SOURCES_DIST) \
+	$(am__check_dbmail_fd_headroom_SOURCES_DIST) \
 	$(am__check_dbmail_imapd_SOURCES_DIST) \
+	$(am__check_dbmail_init_SOURCES_DIST) \
 	$(am__check_dbmail_list_SOURCES_DIST) \
 	$(am__check_dbmail_mailbox_SOURCES_DIST) \
 	$(am__check_dbmail_mailboxstate_SOURCES_DIST) \
@@ -839,75 +862,81 @@ top_srcdir = @top_srcdir@
 @WITHCHECK_TRUE@        $(top_srcdir)/src/imapcommands.c \
 @WITHCHECK_TRUE@        $(top_srcdir)/src/dm_imapsession.c
 
-@WITHCHECK_TRUE@check_dbmail_user_SOURCES = check_dbmail_user.c
-@WITHCHECK_TRUE@check_dbmail_user_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_user_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_init_SOURCES = check_dbmail_init.c
+@WITHCHECK_TRUE@check_dbmail_init_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_init_INCLUDES = @CHECK_CFLAGS@
 @WITHCHECK_TRUE@check_dbmail_auth_SOURCES = check_dbmail_auth.c
 @WITHCHECK_TRUE@check_dbmail_auth_LDADD = $(CHECK_LDADD)
 @WITHCHECK_TRUE@check_dbmail_auth_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_misc_SOURCES = check_dbmail_misc.c
-@WITHCHECK_TRUE@check_dbmail_misc_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_misc_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_list_SOURCES = check_dbmail_list.c
-@WITHCHECK_TRUE@check_dbmail_list_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_list_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_mempool_SOURCES = check_dbmail_mempool.c
-@WITHCHECK_TRUE@check_dbmail_mempool_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_mempool_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_util_SOURCES = check_dbmail_util.c
-@WITHCHECK_TRUE@check_dbmail_util_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_util_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_util_empty_envelope_SOURCES = check_dbmail_util_empty_envelope.c
-@WITHCHECK_TRUE@check_dbmail_util_empty_envelope_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_util_empty_envelope_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_dsn_SOURCES = check_dbmail_dsn.c
-@WITHCHECK_TRUE@check_dbmail_dsn_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_dsn_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_db_SOURCES = check_dbmail_db.c
-@WITHCHECK_TRUE@check_dbmail_db_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_db_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_capa_SOURCES = check_dbmail_capa.c
+@WITHCHECK_TRUE@check_dbmail_capa_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_capa_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_clientbase_SOURCES = check_dbmail_clientbase.c
+@WITHCHECK_TRUE@check_dbmail_clientbase_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_clientbase_INCLUDES = @CHECK_CFLAGS@
 @WITHCHECK_TRUE@check_dbmail_common_SOURCES = check_dbmail_common.c
 @WITHCHECK_TRUE@check_dbmail_common_LDADD = $(CHECK_LDADD)
 @WITHCHECK_TRUE@check_dbmail_common_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_server_SOURCES = check_dbmail_server.c
-@WITHCHECK_TRUE@check_dbmail_server_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_server_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_connection_pool_SOURCES = check_dbmail_connection_pool.c
+@WITHCHECK_TRUE@check_dbmail_connection_pool_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_connection_pool_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_db_SOURCES = check_dbmail_db.c
+@WITHCHECK_TRUE@check_dbmail_db_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_db_INCLUDES = @CHECK_CFLAGS@
 @WITHCHECK_TRUE@check_dbmail_deliver_SOURCES = check_dbmail_deliver.c
 @WITHCHECK_TRUE@check_dbmail_deliver_LDADD = $(CHECK_LDADD)
 @WITHCHECK_TRUE@check_dbmail_deliver_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_message_SOURCES = check_dbmail_message.c
-@WITHCHECK_TRUE@check_dbmail_message_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_message_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_disconnect_all_SOURCES = check_dbmail_disconnect_all.c
+@WITHCHECK_TRUE@check_dbmail_disconnect_all_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_disconnect_all_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_dsn_SOURCES = check_dbmail_dsn.c
+@WITHCHECK_TRUE@check_dbmail_dsn_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_dsn_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_ensure_exit_SOURCES = check_dbmail_ensure_exit.c
+@WITHCHECK_TRUE@check_dbmail_ensure_exit_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_ensure_exit_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_fd_headroom_SOURCES = $(IMAPD) check_dbmail_imapd.c
+@WITHCHECK_TRUE@check_dbmail_fd_headroom_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_fd_headroom_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_imapd_SOURCES = $(IMAPD) check_dbmail_imapd.c
+@WITHCHECK_TRUE@check_dbmail_imapd_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_imapd_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_list_SOURCES = check_dbmail_list.c
+@WITHCHECK_TRUE@check_dbmail_list_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_list_INCLUDES = @CHECK_CFLAGS@
 @WITHCHECK_TRUE@check_dbmail_mailbox_SOURCES = check_dbmail_mailbox.c
 @WITHCHECK_TRUE@check_dbmail_mailbox_LDADD = $(CHECK_LDADD)
 @WITHCHECK_TRUE@check_dbmail_mailbox_INCLUDES = @CHECK_CFLAGS@
 @WITHCHECK_TRUE@check_dbmail_mailboxstate_SOURCES = check_dbmail_mailboxstate.c
 @WITHCHECK_TRUE@check_dbmail_mailboxstate_LDADD = $(CHECK_LDADD)
 @WITHCHECK_TRUE@check_dbmail_mailboxstate_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_imapd_SOURCES = $(IMAPD) check_dbmail_imapd.c
-@WITHCHECK_TRUE@check_dbmail_imapd_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_imapd_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_capa_SOURCES = check_dbmail_capa.c
-@WITHCHECK_TRUE@check_dbmail_capa_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_capa_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_message_SOURCES = check_dbmail_message.c
+@WITHCHECK_TRUE@check_dbmail_message_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_message_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_misc_SOURCES = check_dbmail_misc.c
+@WITHCHECK_TRUE@check_dbmail_misc_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_misc_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_mempool_SOURCES = check_dbmail_mempool.c
+@WITHCHECK_TRUE@check_dbmail_mempool_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_mempool_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_server_SOURCES = check_dbmail_server.c
+@WITHCHECK_TRUE@check_dbmail_server_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_server_INCLUDES = @CHECK_CFLAGS@
 @WITHCHECK_TRUE@check_dbmail_sset_SOURCES = check_dbmail_sset.c $(top_srcdir)/src/dm_sset.c
 @WITHCHECK_TRUE@check_dbmail_sset_LDADD = $(CHECK_LDADD)
 @WITHCHECK_TRUE@check_dbmail_sset_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_string_SOURCES = check_dbmail_string.c 
+@WITHCHECK_TRUE@check_dbmail_string_SOURCES = check_dbmail_string.c
 @WITHCHECK_TRUE@check_dbmail_string_LDADD = $(CHECK_LDADD)
 @WITHCHECK_TRUE@check_dbmail_string_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_ensure_exit_SOURCES = check_dbmail_ensure_exit.c
-@WITHCHECK_TRUE@check_dbmail_ensure_exit_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_ensure_exit_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_connection_pool_SOURCES = check_dbmail_connection_pool.c
-@WITHCHECK_TRUE@check_dbmail_connection_pool_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_connection_pool_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_connection_pool_crash_SOURCES = check_dbmail_connection_pool_crash.c
-@WITHCHECK_TRUE@check_dbmail_connection_pool_crash_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_connection_pool_crash_INCLUDES = @CHECK_CFLAGS@
-@WITHCHECK_TRUE@check_dbmail_disconnect_all_SOURCES = check_dbmail_disconnect_all.c
-@WITHCHECK_TRUE@check_dbmail_disconnect_all_LDADD = $(CHECK_LDADD)
-@WITHCHECK_TRUE@check_dbmail_disconnect_all_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_user_SOURCES = check_dbmail_user.c
+@WITHCHECK_TRUE@check_dbmail_user_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_user_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_util_SOURCES = check_dbmail_util.c
+@WITHCHECK_TRUE@check_dbmail_util_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_util_INCLUDES = @CHECK_CFLAGS@
+@WITHCHECK_TRUE@check_dbmail_util_empty_envelope_SOURCES = check_dbmail_util_empty_envelope.c
+@WITHCHECK_TRUE@check_dbmail_util_empty_envelope_LDADD = $(CHECK_LDADD)
+@WITHCHECK_TRUE@check_dbmail_util_empty_envelope_INCLUDES = @CHECK_CFLAGS@
 all: all-am
 
 .SUFFIXES:
@@ -954,6 +983,10 @@ check_dbmail_capa$(EXEEXT): $(check_dbmail_capa_OBJECTS) $(check_dbmail_capa_DEP
 	@rm -f check_dbmail_capa$(EXEEXT)
 	$(AM_V_CCLD)$(LINK) $(check_dbmail_capa_OBJECTS) $(check_dbmail_capa_LDADD) $(LIBS)
 
+check_dbmail_clientbase$(EXEEXT): $(check_dbmail_clientbase_OBJECTS) $(check_dbmail_clientbase_DEPENDENCIES) $(EXTRA_check_dbmail_clientbase_DEPENDENCIES) 
+	@rm -f check_dbmail_clientbase$(EXEEXT)
+	$(AM_V_CCLD)$(LINK) $(check_dbmail_clientbase_OBJECTS) $(check_dbmail_clientbase_LDADD) $(LIBS)
+
 check_dbmail_common$(EXEEXT): $(check_dbmail_common_OBJECTS) $(check_dbmail_common_DEPENDENCIES) $(EXTRA_check_dbmail_common_DEPENDENCIES) 
 	@rm -f check_dbmail_common$(EXEEXT)
 	$(AM_V_CCLD)$(LINK) $(check_dbmail_common_OBJECTS) $(check_dbmail_common_LDADD) $(LIBS)
@@ -961,10 +994,6 @@ check_dbmail_common$(EXEEXT): $(check_dbmail_common_OBJECTS) $(check_dbmail_comm
 check_dbmail_connection_pool$(EXEEXT): $(check_dbmail_connection_pool_OBJECTS) $(check_dbmail_connection_pool_DEPENDENCIES) $(EXTRA_check_dbmail_connection_pool_DEPENDENCIES) 
 	@rm -f check_dbmail_connection_pool$(EXEEXT)
 	$(AM_V_CCLD)$(LINK) $(check_dbmail_connection_pool_OBJECTS) $(check_dbmail_connection_pool_LDADD) $(LIBS)
-
-check_dbmail_connection_pool_crash$(EXEEXT): $(check_dbmail_connection_pool_crash_OBJECTS) $(check_dbmail_connection_pool_crash_DEPENDENCIES) $(EXTRA_check_dbmail_connection_pool_crash_DEPENDENCIES) 
-	@rm -f check_dbmail_connection_pool_crash$(EXEEXT)
-	$(AM_V_CCLD)$(LINK) $(check_dbmail_connection_pool_crash_OBJECTS) $(check_dbmail_connection_pool_crash_LDADD) $(LIBS)
 
 check_dbmail_db$(EXEEXT): $(check_dbmail_db_OBJECTS) $(check_dbmail_db_DEPENDENCIES) $(EXTRA_check_dbmail_db_DEPENDENCIES) 
 	@rm -f check_dbmail_db$(EXEEXT)
@@ -1004,9 +1033,17 @@ $(top_builddir)/src/dm_imapsession.$(OBJEXT):  \
 	$(top_builddir)/src/$(am__dirstamp) \
 	$(top_builddir)/src/$(DEPDIR)/$(am__dirstamp)
 
+check_dbmail_fd_headroom$(EXEEXT): $(check_dbmail_fd_headroom_OBJECTS) $(check_dbmail_fd_headroom_DEPENDENCIES) $(EXTRA_check_dbmail_fd_headroom_DEPENDENCIES) 
+	@rm -f check_dbmail_fd_headroom$(EXEEXT)
+	$(AM_V_CCLD)$(LINK) $(check_dbmail_fd_headroom_OBJECTS) $(check_dbmail_fd_headroom_LDADD) $(LIBS)
+
 check_dbmail_imapd$(EXEEXT): $(check_dbmail_imapd_OBJECTS) $(check_dbmail_imapd_DEPENDENCIES) $(EXTRA_check_dbmail_imapd_DEPENDENCIES) 
 	@rm -f check_dbmail_imapd$(EXEEXT)
 	$(AM_V_CCLD)$(LINK) $(check_dbmail_imapd_OBJECTS) $(check_dbmail_imapd_LDADD) $(LIBS)
+
+check_dbmail_init$(EXEEXT): $(check_dbmail_init_OBJECTS) $(check_dbmail_init_DEPENDENCIES) $(EXTRA_check_dbmail_init_DEPENDENCIES) 
+	@rm -f check_dbmail_init$(EXEEXT)
+	$(AM_V_CCLD)$(LINK) $(check_dbmail_init_OBJECTS) $(check_dbmail_init_LDADD) $(LIBS)
 
 check_dbmail_list$(EXEEXT): $(check_dbmail_list_OBJECTS) $(check_dbmail_list_DEPENDENCIES) $(EXTRA_check_dbmail_list_DEPENDENCIES) 
 	@rm -f check_dbmail_list$(EXEEXT)
@@ -1073,15 +1110,16 @@ distclean-compile:
 @AMDEP_TRUE@@am__include@ @am__quote@$(top_builddir)/src/$(DEPDIR)/imapcommands.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_auth.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_capa.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_clientbase.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_common.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_connection_pool.Po@am__quote@ # am--include-marker
-@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_connection_pool_crash.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_db.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_deliver.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_disconnect_all.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_dsn.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_ensure_exit.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_imapd.Po@am__quote@ # am--include-marker
+@AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_init.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_list.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_mailbox.Po@am__quote@ # am--include-marker
 @AMDEP_TRUE@@am__include@ @am__quote@./$(DEPDIR)/check_dbmail_mailboxstate.Po@am__quote@ # am--include-marker
@@ -1349,6 +1387,34 @@ recheck: all
 	        am__force_recheck=am--force-recheck \
 	        TEST_LOGS="$$log_list"; \
 	exit $$?
+check_dbmail_init.log: check_dbmail_init$(EXEEXT)
+	@p='check_dbmail_init$(EXEEXT)'; \
+	b='check_dbmail_init'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_auth.log: check_dbmail_auth$(EXEEXT)
+	@p='check_dbmail_auth$(EXEEXT)'; \
+	b='check_dbmail_auth'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_capa.log: check_dbmail_capa$(EXEEXT)
+	@p='check_dbmail_capa$(EXEEXT)'; \
+	b='check_dbmail_capa'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_clientbase.log: check_dbmail_clientbase$(EXEEXT)
+	@p='check_dbmail_clientbase$(EXEEXT)'; \
+	b='check_dbmail_clientbase'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
 check_dbmail_common.log: check_dbmail_common$(EXEEXT)
 	@p='check_dbmail_common$(EXEEXT)'; \
 	b='check_dbmail_common'; \
@@ -1356,9 +1422,16 @@ check_dbmail_common.log: check_dbmail_common$(EXEEXT)
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
 	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_server.log: check_dbmail_server$(EXEEXT)
-	@p='check_dbmail_server$(EXEEXT)'; \
-	b='check_dbmail_server'; \
+check_dbmail_connection_pool.log: check_dbmail_connection_pool$(EXEEXT)
+	@p='check_dbmail_connection_pool$(EXEEXT)'; \
+	b='check_dbmail_connection_pool'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_db.log: check_dbmail_db$(EXEEXT)
+	@p='check_dbmail_db$(EXEEXT)'; \
+	b='check_dbmail_db'; \
 	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
@@ -1370,6 +1443,34 @@ check_dbmail_deliver.log: check_dbmail_deliver$(EXEEXT)
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
 	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_disconnect_all.log: check_dbmail_disconnect_all$(EXEEXT)
+	@p='check_dbmail_disconnect_all$(EXEEXT)'; \
+	b='check_dbmail_disconnect_all'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_dsn.log: check_dbmail_dsn$(EXEEXT)
+	@p='check_dbmail_dsn$(EXEEXT)'; \
+	b='check_dbmail_dsn'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_ensure_exit.log: check_dbmail_ensure_exit$(EXEEXT)
+	@p='check_dbmail_ensure_exit$(EXEEXT)'; \
+	b='check_dbmail_ensure_exit'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_fd_headroom.log: check_dbmail_fd_headroom$(EXEEXT)
+	@p='check_dbmail_fd_headroom$(EXEEXT)'; \
+	b='check_dbmail_fd_headroom'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
 check_dbmail_imapd.log: check_dbmail_imapd$(EXEEXT)
 	@p='check_dbmail_imapd$(EXEEXT)'; \
 	b='check_dbmail_imapd'; \
@@ -1377,9 +1478,9 @@ check_dbmail_imapd.log: check_dbmail_imapd$(EXEEXT)
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
 	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_message.log: check_dbmail_message$(EXEEXT)
-	@p='check_dbmail_message$(EXEEXT)'; \
-	b='check_dbmail_message'; \
+check_dbmail_list.log: check_dbmail_list$(EXEEXT)
+	@p='check_dbmail_list$(EXEEXT)'; \
+	b='check_dbmail_list'; \
 	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
@@ -1398,9 +1499,9 @@ check_dbmail_mailboxstate.log: check_dbmail_mailboxstate$(EXEEXT)
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
 	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_auth.log: check_dbmail_auth$(EXEEXT)
-	@p='check_dbmail_auth$(EXEEXT)'; \
-	b='check_dbmail_auth'; \
+check_dbmail_message.log: check_dbmail_message$(EXEEXT)
+	@p='check_dbmail_message$(EXEEXT)'; \
+	b='check_dbmail_message'; \
 	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
@@ -1412,16 +1513,30 @@ check_dbmail_misc.log: check_dbmail_misc$(EXEEXT)
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
 	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_list.log: check_dbmail_list$(EXEEXT)
-	@p='check_dbmail_list$(EXEEXT)'; \
-	b='check_dbmail_list'; \
+check_dbmail_mempool.log: check_dbmail_mempool$(EXEEXT)
+	@p='check_dbmail_mempool$(EXEEXT)'; \
+	b='check_dbmail_mempool'; \
 	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
 	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_mempool.log: check_dbmail_mempool$(EXEEXT)
-	@p='check_dbmail_mempool$(EXEEXT)'; \
-	b='check_dbmail_mempool'; \
+check_dbmail_server.log: check_dbmail_server$(EXEEXT)
+	@p='check_dbmail_server$(EXEEXT)'; \
+	b='check_dbmail_server'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_sset.log: check_dbmail_sset$(EXEEXT)
+	@p='check_dbmail_sset$(EXEEXT)'; \
+	b='check_dbmail_sset'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+check_dbmail_string.log: check_dbmail_string$(EXEEXT)
+	@p='check_dbmail_string$(EXEEXT)'; \
+	b='check_dbmail_string'; \
 	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
@@ -1443,69 +1558,6 @@ check_dbmail_util.log: check_dbmail_util$(EXEEXT)
 check_dbmail_util_empty_envelope.log: check_dbmail_util_empty_envelope$(EXEEXT)
 	@p='check_dbmail_util_empty_envelope$(EXEEXT)'; \
 	b='check_dbmail_util_empty_envelope'; \
-	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
-	--log-file $$b.log --trs-file $$b.trs \
-	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
-	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_dsn.log: check_dbmail_dsn$(EXEEXT)
-	@p='check_dbmail_dsn$(EXEEXT)'; \
-	b='check_dbmail_dsn'; \
-	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
-	--log-file $$b.log --trs-file $$b.trs \
-	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
-	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_capa.log: check_dbmail_capa$(EXEEXT)
-	@p='check_dbmail_capa$(EXEEXT)'; \
-	b='check_dbmail_capa'; \
-	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
-	--log-file $$b.log --trs-file $$b.trs \
-	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
-	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_sset.log: check_dbmail_sset$(EXEEXT)
-	@p='check_dbmail_sset$(EXEEXT)'; \
-	b='check_dbmail_sset'; \
-	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
-	--log-file $$b.log --trs-file $$b.trs \
-	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
-	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_string.log: check_dbmail_string$(EXEEXT)
-	@p='check_dbmail_string$(EXEEXT)'; \
-	b='check_dbmail_string'; \
-	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
-	--log-file $$b.log --trs-file $$b.trs \
-	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
-	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_db.log: check_dbmail_db$(EXEEXT)
-	@p='check_dbmail_db$(EXEEXT)'; \
-	b='check_dbmail_db'; \
-	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
-	--log-file $$b.log --trs-file $$b.trs \
-	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
-	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_ensure_exit.log: check_dbmail_ensure_exit$(EXEEXT)
-	@p='check_dbmail_ensure_exit$(EXEEXT)'; \
-	b='check_dbmail_ensure_exit'; \
-	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
-	--log-file $$b.log --trs-file $$b.trs \
-	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
-	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_connection_pool.log: check_dbmail_connection_pool$(EXEEXT)
-	@p='check_dbmail_connection_pool$(EXEEXT)'; \
-	b='check_dbmail_connection_pool'; \
-	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
-	--log-file $$b.log --trs-file $$b.trs \
-	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
-	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_connection_pool_crash.log: check_dbmail_connection_pool_crash$(EXEEXT)
-	@p='check_dbmail_connection_pool_crash$(EXEEXT)'; \
-	b='check_dbmail_connection_pool_crash'; \
-	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
-	--log-file $$b.log --trs-file $$b.trs \
-	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
-	"$$tst" $(AM_TESTS_FD_REDIRECT)
-check_dbmail_disconnect_all.log: check_dbmail_disconnect_all$(EXEEXT)
-	@p='check_dbmail_disconnect_all$(EXEEXT)'; \
-	b='check_dbmail_disconnect_all'; \
 	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
@@ -1611,15 +1663,16 @@ distclean: distclean-am
 	-rm -f $(top_builddir)/src/$(DEPDIR)/imapcommands.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_auth.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_capa.Po
+	-rm -f ./$(DEPDIR)/check_dbmail_clientbase.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_common.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_connection_pool.Po
-	-rm -f ./$(DEPDIR)/check_dbmail_connection_pool_crash.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_db.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_deliver.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_disconnect_all.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_dsn.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_ensure_exit.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_imapd.Po
+	-rm -f ./$(DEPDIR)/check_dbmail_init.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_list.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_mailbox.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_mailboxstate.Po
@@ -1684,15 +1737,16 @@ maintainer-clean: maintainer-clean-am
 	-rm -f $(top_builddir)/src/$(DEPDIR)/imapcommands.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_auth.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_capa.Po
+	-rm -f ./$(DEPDIR)/check_dbmail_clientbase.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_common.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_connection_pool.Po
-	-rm -f ./$(DEPDIR)/check_dbmail_connection_pool_crash.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_db.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_deliver.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_disconnect_all.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_dsn.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_ensure_exit.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_imapd.Po
+	-rm -f ./$(DEPDIR)/check_dbmail_init.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_list.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_mailbox.Po
 	-rm -f ./$(DEPDIR)/check_dbmail_mailboxstate.Po
